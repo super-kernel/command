@@ -59,8 +59,7 @@ final class HelloCommand extends SymfonyCommand
 Build the project and run the command by its alias:
 
 ```bash
-skernel build
-php bin/bootstrap.php hello
+skernel run hello
 ```
 
 It prints `Hello`.
