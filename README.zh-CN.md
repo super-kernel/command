@@ -59,8 +59,7 @@ final class HelloCommand extends SymfonyCommand
 构建项目，然后用别名运行命令：
 
 ```bash
-skernel build
-php bin/bootstrap.php hello
+skernel run hello
 ```
 
 它会打印 `Hello`。
