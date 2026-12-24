@@ -80,7 +80,7 @@ skernel run hello
 
 ## 文档
 
-开发者文档介绍了声明规则、向命令注入服务、内置命令和工具命令，以及每条错误消息：[SuperKernel Command](https://github.com/super-kernel/.github/blob/main/docs/components/command.zh-CN.md)。
+开发者文档介绍了声明规则、向命令注入服务、内置命令和工具命令，以及每条错误消息：[SuperKernel Command](https://github.com/super-kernel/.github/blob/main/docs/zh-CN/components/command.md)。
 
 ## 许可证
 
