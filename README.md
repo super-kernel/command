@@ -80,7 +80,7 @@ It prints `Hello`.
 
 ## Documentation
 
-The developer documentation describes the declaration rules, injecting services into commands, built-in and tool commands, and every error message: [SuperKernel Command](https://github.com/super-kernel/.github/blob/main/docs/components/command.md).
+The developer documentation describes the declaration rules, injecting services into commands, built-in and tool commands, and every error message: [SuperKernel Command](https://github.com/super-kernel/.github/blob/main/docs/en/components/command.md).
 
 ## License
 
