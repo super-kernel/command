@@ -19,6 +19,14 @@ use function array_shift;
 use function get_debug_type;
 use function sprintf;
 
+/**
+ * Loads the commands declared with #[Command] for a Symfony Console application, creating each through the container
+ * only when it is run; listing reads the declarations.
+ *
+ * The container provides it as CommandLoaderInterface.
+ *
+ * @internal
+ */
 final readonly class CommandLoader implements CommandLoaderInterface
 {
     /**

@@ -10,6 +10,13 @@ use SuperKernel\Event\BeforeApplicationStart;
 use Symfony\Component\Console\Application;
 use Symfony\Component\Console\CommandLoader\CommandLoaderInterface;
 
+/**
+ * Gives a Symfony Console application the command loader before it starts.
+ *
+ * DI and the event dispatcher discover it through #[Listener].
+ *
+ * @internal
+ */
 #[Listener]
 final readonly class BeforeApplicationStartListener implements ListenerInterface
 {
