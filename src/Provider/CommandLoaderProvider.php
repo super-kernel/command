@@ -19,6 +19,13 @@ use function is_a;
 use function is_string;
 use function sprintf;
 
+/**
+ * Creates the command loader from the classes declared with #[Command] and rejects two commands with one name.
+ *
+ * DI discovers it through #[FactoryProvider].
+ *
+ * @internal
+ */
 #[FactoryProvider(CommandLoaderInterface::class)]
 final readonly class CommandLoaderProvider
 {
